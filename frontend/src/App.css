@@ -1,0 +1,79 @@
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.controls-container {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 20px;
+  background: #3a3f4b;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.control-group h3 {
+  margin: 0 0 15px 0;
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+.button-group button {
+  padding: 10px 20px;
+  margin: 0 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #555;
+  color: white;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.button-group button.active-btn {
+  background-color: #61dafb;
+  color: #282c34;
+}
+
+.button-group button:hover {
+  opacity: 0.9;
+}
+
+.slider {
+  width: 200px;
+  cursor: pointer;
+}
+
+.video-container {
+  border: 5px solid #61dafb;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(97, 218, 251, 0.2);
+}
+
+.video-feed {
+  display: block;
+  
+  width: 100%; 
+  max-width: 1000px; 
+}
+
+.footer {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 20px;
+}
